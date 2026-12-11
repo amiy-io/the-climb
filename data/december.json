@@ -1,0 +1,516 @@
+{
+  "month": "December",
+  "monthFile": "december",
+  "rosterSize": 40,
+  "generatedAt": "2026-12-11T10:23:55.348Z",
+  "topEarner": {
+    "name": "Elida Avdimetaj",
+    "account": "Draftt.io",
+    "initials": "EA",
+    "id": "elida",
+    "meetings": 12,
+    "kpi": 5,
+    "tier": 5,
+    "bonus": 1067,
+    "baseBonus": 730,
+    "extraBonus": 250,
+    "specialBonus": 87,
+    "kpiProgressPct": 240,
+    "overBy": 7,
+    "summary": "KPI smashed. 7 meetings over target."
+  },
+  "paidOutTotal": 0,
+  "paidOut": [],
+  "seasonTrack": [
+    {
+      "name": "Elida Avdimetaj",
+      "initials": "EA",
+      "id": "elida",
+      "meetings": 12,
+      "kpi": 5,
+      "pct": 100
+    },
+    {
+      "name": "Medina Gashi",
+      "initials": "MG",
+      "id": "medina",
+      "meetings": 5,
+      "kpi": 5,
+      "pct": 100
+    },
+    {
+      "name": "Drijon Shala",
+      "initials": "DS",
+      "id": "drijon",
+      "meetings": 0,
+      "kpi": 4,
+      "pct": 0
+    },
+    {
+      "name": "Natasa Dimovska",
+      "initials": "ND",
+      "id": "natasa",
+      "meetings": 2,
+      "kpi": 5,
+      "pct": 40
+    },
+    {
+      "name": "Lear Chilku",
+      "initials": "LC",
+      "id": "lear",
+      "meetings": 1,
+      "kpi": 3,
+      "pct": 33
+    },
+    {
+      "name": "Art Qorrolli",
+      "initials": "AQ",
+      "id": "art",
+      "meetings": 1,
+      "kpi": 5,
+      "pct": 20
+    },
+    {
+      "name": "Rona Kingji",
+      "initials": "RK",
+      "id": "rona",
+      "meetings": 1,
+      "kpi": 3,
+      "pct": 33
+    },
+    {
+      "name": "Aleksandro Klincarski",
+      "initials": "AK",
+      "id": "aleksandro",
+      "meetings": 0,
+      "kpi": 6,
+      "pct": 0
+    }
+  ],
+  "allEarners": [
+    {
+      "name": "Elida Avdimetaj",
+      "account": "Draftt.io",
+      "initials": "EA",
+      "id": "elida",
+      "meetings": 12,
+      "kpi": 5,
+      "bonus": 1067,
+      "approved": false,
+      "kpiProgressPct": 240
+    },
+    {
+      "name": "Medina Gashi",
+      "account": "Draftt.io",
+      "initials": "MG",
+      "id": "medina",
+      "meetings": 5,
+      "kpi": 5,
+      "bonus": 380,
+      "approved": false,
+      "kpiProgressPct": 100
+    },
+    {
+      "name": "Drijon Shala",
+      "account": "BLOCKS",
+      "initials": "DS",
+      "id": "drijon",
+      "meetings": 0,
+      "kpi": 4,
+      "bonus": 50,
+      "approved": false,
+      "kpiProgressPct": 0
+    },
+    {
+      "name": "Natasa Dimovska",
+      "account": "Ignize",
+      "initials": "ND",
+      "id": "natasa",
+      "meetings": 2,
+      "kpi": 5,
+      "bonus": 40,
+      "approved": false,
+      "kpiProgressPct": 40
+    },
+    {
+      "name": "Lear Chilku",
+      "account": "Pavilion",
+      "initials": "LC",
+      "id": "lear",
+      "meetings": 1,
+      "kpi": 3,
+      "bonus": 20,
+      "approved": false,
+      "kpiProgressPct": 33
+    },
+    {
+      "name": "Art Qorrolli",
+      "account": "Swimm",
+      "initials": "AQ",
+      "id": "art",
+      "meetings": 1,
+      "kpi": 5,
+      "bonus": 20,
+      "approved": false,
+      "kpiProgressPct": 20
+    },
+    {
+      "name": "Rona Kingji",
+      "account": "Bites",
+      "initials": "RK",
+      "id": "rona",
+      "meetings": 1,
+      "kpi": 3,
+      "bonus": 20,
+      "approved": false,
+      "kpiProgressPct": 33
+    },
+    {
+      "name": "Aleksandro Klincarski",
+      "account": "Guardz",
+      "initials": "AK",
+      "id": "aleksandro",
+      "meetings": 0,
+      "kpi": 6,
+      "bonus": 0,
+      "approved": false,
+      "kpiProgressPct": 0
+    },
+    {
+      "name": "Flamur Osmani",
+      "account": "Guardz",
+      "initials": "FO",
+      "id": "flamur",
+      "meetings": 0,
+      "kpi": 6,
+      "bonus": 0,
+      "approved": false,
+      "kpiProgressPct": 0
+    },
+    {
+      "name": "Agon Jakupi",
+      "account": "Guardz",
+      "initials": "AJ",
+      "id": "agon",
+      "meetings": 0,
+      "kpi": 6,
+      "bonus": 0,
+      "approved": false,
+      "kpiProgressPct": 0
+    },
+    {
+      "name": "Mac Torralba",
+      "account": "Guardz",
+      "initials": "MT",
+      "id": "mac",
+      "meetings": 0,
+      "kpi": 6,
+      "bonus": 0,
+      "approved": false,
+      "kpiProgressPct": 0
+    },
+    {
+      "name": "Xhana Aliu",
+      "account": "Salestor",
+      "initials": "XA",
+      "id": "xhana",
+      "meetings": 0,
+      "kpi": 5,
+      "bonus": 0,
+      "approved": false,
+      "kpiProgressPct": 0
+    },
+    {
+      "name": "Josh Akamihe",
+      "account": "ubx cloud",
+      "initials": "JA",
+      "id": "josh",
+      "meetings": 0,
+      "kpi": 4,
+      "bonus": 0,
+      "approved": false,
+      "kpiProgressPct": 0
+    },
+    {
+      "name": "Erblin Ramusa",
+      "account": "Pavilion",
+      "initials": "ER",
+      "id": "erblin",
+      "meetings": 0,
+      "kpi": 5,
+      "bonus": 0,
+      "approved": false,
+      "kpiProgressPct": 0
+    },
+    {
+      "name": "George Bugarovic",
+      "account": "Cloud IBR",
+      "initials": "GB",
+      "id": "george",
+      "meetings": 0,
+      "kpi": 7,
+      "bonus": 0,
+      "approved": false,
+      "kpiProgressPct": 0
+    },
+    {
+      "name": "Metodi Atanasov",
+      "account": "Global Surveyz",
+      "initials": "MA",
+      "id": "metodi",
+      "meetings": 0,
+      "kpi": 5,
+      "bonus": 0,
+      "approved": false,
+      "kpiProgressPct": 0
+    },
+    {
+      "name": "Nemanja Stankovic",
+      "account": "Global Surveyz",
+      "initials": "NS",
+      "id": "nemanja",
+      "meetings": 0,
+      "kpi": 5,
+      "bonus": 0,
+      "approved": false,
+      "kpiProgressPct": 0
+    },
+    {
+      "name": "Elena Ristovska",
+      "account": "Hear.ai",
+      "initials": "ER",
+      "id": "elena",
+      "meetings": 0,
+      "kpi": 5,
+      "bonus": 0,
+      "approved": false,
+      "kpiProgressPct": 0
+    },
+    {
+      "name": "Arianna Kabashi",
+      "account": "Hear.ai",
+      "initials": "AK",
+      "id": "arianna",
+      "meetings": 0,
+      "kpi": 5,
+      "bonus": 0,
+      "approved": false,
+      "kpiProgressPct": 0
+    },
+    {
+      "name": " Milena Mitrushov",
+      "account": "Amiy",
+      "initials": "MM",
+      "id": "milena",
+      "meetings": 0,
+      "kpi": 3,
+      "bonus": 0,
+      "approved": false,
+      "kpiProgressPct": 0
+    },
+    {
+      "name": "Metodi Atanasov",
+      "account": "Ledge.co",
+      "initials": "MA",
+      "id": "metodi",
+      "meetings": 0,
+      "kpi": 4,
+      "bonus": 0,
+      "approved": false,
+      "kpiProgressPct": 0
+    },
+    {
+      "name": "Lea Buzhala",
+      "account": "Ledge.co",
+      "initials": "LB",
+      "id": "lea",
+      "meetings": 0,
+      "kpi": 4,
+      "bonus": 0,
+      "approved": false,
+      "kpiProgressPct": 0
+    },
+    {
+      "name": "Metodi Atanasov",
+      "account": "BLOCKS",
+      "initials": "MA",
+      "id": "metodi",
+      "meetings": 0,
+      "kpi": 3,
+      "bonus": 0,
+      "approved": false,
+      "kpiProgressPct": 0
+    },
+    {
+      "name": " Paul Shatilov",
+      "account": "Markival",
+      "initials": "PS",
+      "id": "paul",
+      "meetings": 0,
+      "kpi": 4,
+      "bonus": 0,
+      "approved": false,
+      "kpiProgressPct": 0
+    },
+    {
+      "name": "George Bugarovic",
+      "account": "Markival",
+      "initials": "GB",
+      "id": "george",
+      "meetings": 0,
+      "kpi": 4,
+      "bonus": 0,
+      "approved": false,
+      "kpiProgressPct": 0
+    },
+    {
+      "name": "Metodi Atanasov",
+      "account": "Swimm",
+      "initials": "MA",
+      "id": "metodi",
+      "meetings": 0,
+      "kpi": 5,
+      "bonus": 0,
+      "approved": false,
+      "kpiProgressPct": 0
+    },
+    {
+      "name": "Natasa Dimovska",
+      "account": "Swimm",
+      "initials": "ND",
+      "id": "natasa",
+      "meetings": 0,
+      "kpi": 5,
+      "bonus": 0,
+      "approved": false,
+      "kpiProgressPct": 0
+    },
+    {
+      "name": "Aleksandro Klincarski",
+      "account": "Swimm",
+      "initials": "AK",
+      "id": "aleksandro",
+      "meetings": 0,
+      "kpi": 5,
+      "bonus": 0,
+      "approved": false,
+      "kpiProgressPct": 0
+    },
+    {
+      "name": "Redi Muriqi",
+      "account": "Swimm",
+      "initials": "RM",
+      "id": "redi",
+      "meetings": 0,
+      "kpi": 5,
+      "bonus": 0,
+      "approved": false,
+      "kpiProgressPct": 0
+    },
+    {
+      "name": "Mais Cash",
+      "account": "Swimm",
+      "initials": "MC",
+      "id": "mais",
+      "meetings": 0,
+      "kpi": 5,
+      "bonus": 0,
+      "approved": false,
+      "kpiProgressPct": 0
+    },
+    {
+      "name": "Gezim Rringaj",
+      "account": "Swimm",
+      "initials": "GR",
+      "id": "gezim",
+      "meetings": 0,
+      "kpi": 5,
+      "bonus": 0,
+      "approved": false,
+      "kpiProgressPct": 0
+    },
+    {
+      "name": "Gentian Elezi",
+      "account": "Swimm",
+      "initials": "GE",
+      "id": "gentian",
+      "meetings": 0,
+      "kpi": 5,
+      "bonus": 0,
+      "approved": false,
+      "kpiProgressPct": 0
+    },
+    {
+      "name": "Deni Çava",
+      "account": "Swimm",
+      "initials": "DÇ",
+      "id": "deni",
+      "meetings": 0,
+      "kpi": 5,
+      "bonus": 0,
+      "approved": false,
+      "kpiProgressPct": 0
+    },
+    {
+      "name": "Altin Krasniqi",
+      "account": "Swimm",
+      "initials": "AK",
+      "id": "altin",
+      "meetings": 0,
+      "kpi": 5,
+      "bonus": 0,
+      "approved": false,
+      "kpiProgressPct": 0
+    },
+    {
+      "name": "Vesa Avdiu",
+      "account": "Draftt.io",
+      "initials": "VA",
+      "id": "vesa",
+      "meetings": 0,
+      "kpi": 5,
+      "bonus": 0,
+      "approved": false,
+      "kpiProgressPct": 0
+    },
+    {
+      "name": "Klodian Kelmendi",
+      "account": "NeroView",
+      "initials": "KK",
+      "id": "klodian",
+      "meetings": 0,
+      "kpi": 4,
+      "bonus": 0,
+      "approved": false,
+      "kpiProgressPct": 0
+    },
+    {
+      "name": "Liza Krivaça",
+      "account": "ClarityQ",
+      "initials": "LK",
+      "id": "liza",
+      "meetings": 0,
+      "kpi": 4,
+      "bonus": 0,
+      "approved": false,
+      "kpiProgressPct": 0
+    },
+    {
+      "name": "Rea Bitri",
+      "account": "Bites",
+      "initials": "RB",
+      "id": "rea",
+      "meetings": 0,
+      "kpi": 3,
+      "bonus": 0,
+      "approved": false,
+      "kpiProgressPct": 0
+    }
+  ],
+  "stats": {
+    "totalRecords": 42,
+    "aggregatedRows": 39,
+    "approvedCount": 0,
+    "uniqueSdrs": 32
+  }
+}
