@@ -2,7 +2,7 @@
   "month": "December",
   "monthFile": "december",
   "rosterSize": 40,
-  "generatedAt": "2026-12-14T11:01:04.678Z",
+  "generatedAt": "2026-12-14T12:01:57.180Z",
   "topEarner": {
     "name": "Elida Avdimetaj",
     "account": "Draftt.io",
@@ -63,6 +63,14 @@
       "pct": 33
     },
     {
+      "name": "Lea Buzhala",
+      "initials": "LB",
+      "id": "lea",
+      "meetings": 1,
+      "kpi": 4,
+      "pct": 25
+    },
+    {
       "name": "Art Qorrolli",
       "initials": "AQ",
       "id": "art",
@@ -77,14 +85,6 @@
       "meetings": 1,
       "kpi": 4,
       "pct": 25
-    },
-    {
-      "name": "Rona Kingji",
-      "initials": "RK",
-      "id": "rona",
-      "meetings": 1,
-      "kpi": 3,
-      "pct": 33
     }
   ],
   "allEarners": [
@@ -142,6 +142,17 @@
       "bonus": 20,
       "approved": false,
       "kpiProgressPct": 33
+    },
+    {
+      "name": "Lea Buzhala",
+      "account": "Ledge.co",
+      "initials": "LB",
+      "id": "lea",
+      "meetings": 1,
+      "kpi": 4,
+      "bonus": 20,
+      "approved": false,
+      "kpiProgressPct": 25
     },
     {
       "name": "Art Qorrolli",
@@ -324,17 +335,6 @@
       "account": "Ledge.co",
       "initials": "MA",
       "id": "metodi",
-      "meetings": 0,
-      "kpi": 4,
-      "bonus": 0,
-      "approved": false,
-      "kpiProgressPct": 0
-    },
-    {
-      "name": "Lea Buzhala",
-      "account": "Ledge.co",
-      "initials": "LB",
-      "id": "lea",
       "meetings": 0,
       "kpi": 4,
       "bonus": 0,
