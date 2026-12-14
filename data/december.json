@@ -2,7 +2,7 @@
   "month": "December",
   "monthFile": "december",
   "rosterSize": 40,
-  "generatedAt": "2026-12-14T15:04:07.312Z",
+  "generatedAt": "2026-12-14T16:01:42.310Z",
   "topEarner": {
     "name": "Elida Avdimetaj",
     "account": "Draftt.io",
@@ -55,6 +55,14 @@
       "pct": 40
     },
     {
+      "name": "Vesa Avdiu",
+      "initials": "VA",
+      "id": "vesa",
+      "meetings": 1,
+      "kpi": 5,
+      "pct": 20
+    },
+    {
       "name": "Lear Chilku",
       "initials": "LC",
       "id": "lear",
@@ -77,14 +85,6 @@
       "meetings": 1,
       "kpi": 5,
       "pct": 20
-    },
-    {
-      "name": "Liza Krivaça",
-      "initials": "LK",
-      "id": "liza",
-      "meetings": 1,
-      "kpi": 4,
-      "pct": 25
     }
   ],
   "allEarners": [
@@ -131,6 +131,17 @@
       "bonus": 40,
       "approved": false,
       "kpiProgressPct": 40
+    },
+    {
+      "name": "Vesa Avdiu",
+      "account": "Draftt.io",
+      "initials": "VA",
+      "id": "vesa",
+      "meetings": 1,
+      "kpi": 5,
+      "bonus": 40,
+      "approved": false,
+      "kpiProgressPct": 20
     },
     {
       "name": "Lear Chilku",
@@ -467,17 +478,6 @@
       "account": "Swimm",
       "initials": "AK",
       "id": "altin",
-      "meetings": 0,
-      "kpi": 5,
-      "bonus": 0,
-      "approved": false,
-      "kpiProgressPct": 0
-    },
-    {
-      "name": "Vesa Avdiu",
-      "account": "Draftt.io",
-      "initials": "VA",
-      "id": "vesa",
       "meetings": 0,
       "kpi": 5,
       "bonus": 0,
