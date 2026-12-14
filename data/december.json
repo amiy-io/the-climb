@@ -2,7 +2,7 @@
   "month": "December",
   "monthFile": "december",
   "rosterSize": 40,
-  "generatedAt": "2026-12-14T13:04:33.359Z",
+  "generatedAt": "2026-12-14T14:02:44.367Z",
   "topEarner": {
     "name": "Elida Avdimetaj",
     "account": "Draftt.io",
@@ -42,9 +42,9 @@
       "name": "Drijon Shala",
       "initials": "DS",
       "id": "drijon",
-      "meetings": 0,
+      "meetings": 1,
       "kpi": 4,
-      "pct": 0
+      "pct": 25
     },
     {
       "name": "Natasa Dimovska",
@@ -115,11 +115,11 @@
       "account": "BLOCKS",
       "initials": "DS",
       "id": "drijon",
-      "meetings": 0,
+      "meetings": 1,
       "kpi": 4,
-      "bonus": 50,
+      "bonus": 70,
       "approved": false,
-      "kpiProgressPct": 0
+      "kpiProgressPct": 25
     },
     {
       "name": "Natasa Dimovska",
