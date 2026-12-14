@@ -1,8 +1,8 @@
 {
   "month": "December",
   "monthFile": "december",
-  "rosterSize": 40,
-  "generatedAt": "2026-12-14T17:03:26.610Z",
+  "rosterSize": 39,
+  "generatedAt": "2026-12-14T18:02:08.683Z",
   "topEarner": {
     "name": "Elida Avdimetaj",
     "account": "Draftt.io",
@@ -34,7 +34,7 @@
       "name": "Medina Gashi",
       "initials": "MG",
       "id": "medina",
-      "meetings": 5,
+      "meetings": 10,
       "kpi": 5,
       "pct": 100
     },
@@ -104,11 +104,11 @@
       "account": "Draftt.io",
       "initials": "MG",
       "id": "medina",
-      "meetings": 5,
+      "meetings": 10,
       "kpi": 5,
-      "bonus": 380,
+      "bonus": 780,
       "approved": false,
-      "kpiProgressPct": 100
+      "kpiProgressPct": 200
     },
     {
       "name": "Drijon Shala",
@@ -441,17 +441,6 @@
       "kpiProgressPct": 0
     },
     {
-      "name": "Gezim Rringaj",
-      "account": "Swimm",
-      "initials": "GR",
-      "id": "gezim",
-      "meetings": 0,
-      "kpi": 5,
-      "bonus": 0,
-      "approved": false,
-      "kpiProgressPct": 0
-    },
-    {
       "name": "Gentian Elezi",
       "account": "Swimm",
       "initials": "GE",
@@ -509,8 +498,8 @@
   ],
   "stats": {
     "totalRecords": 42,
-    "aggregatedRows": 39,
+    "aggregatedRows": 38,
     "approvedCount": 0,
-    "uniqueSdrs": 32
+    "uniqueSdrs": 31
   }
 }
