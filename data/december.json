@@ -2,7 +2,7 @@
   "month": "December",
   "monthFile": "december",
   "rosterSize": 44,
-  "generatedAt": "2026-12-15T20:03:34.712Z",
+  "generatedAt": "2026-12-15T21:04:31.267Z",
   "topEarner": {
     "name": "Elida Avdimetaj",
     "account": "Draftt.io",
@@ -47,6 +47,14 @@
       "pct": 25
     },
     {
+      "name": "Lea Buzhala",
+      "initials": "LB",
+      "id": "lea",
+      "meetings": 2,
+      "kpi": 4,
+      "pct": 50
+    },
+    {
       "name": "Natasa Dimovska",
       "initials": "ND",
       "id": "natasa",
@@ -69,14 +77,6 @@
       "meetings": 1,
       "kpi": 3,
       "pct": 33
-    },
-    {
-      "name": "Lea Buzhala",
-      "initials": "LB",
-      "id": "lea",
-      "meetings": 1,
-      "kpi": 4,
-      "pct": 25
     },
     {
       "name": "Art Qorrolli",
@@ -122,6 +122,17 @@
       "kpiProgressPct": 25
     },
     {
+      "name": "Lea Buzhala",
+      "account": "Ledge.co",
+      "initials": "LB",
+      "id": "lea",
+      "meetings": 2,
+      "kpi": 4,
+      "bonus": 40,
+      "approved": false,
+      "kpiProgressPct": 50
+    },
+    {
       "name": "Natasa Dimovska",
       "account": "Ignize",
       "initials": "ND",
@@ -155,17 +166,6 @@
       "kpiProgressPct": 33
     },
     {
-      "name": "Lea Buzhala",
-      "account": "Ledge.co",
-      "initials": "LB",
-      "id": "lea",
-      "meetings": 1,
-      "kpi": 4,
-      "bonus": 20,
-      "approved": false,
-      "kpiProgressPct": 25
-    },
-    {
       "name": "Art Qorrolli",
       "account": "Swimm",
       "initials": "AQ",
@@ -197,6 +197,17 @@
       "bonus": 20,
       "approved": false,
       "kpiProgressPct": 33
+    },
+    {
+      "name": "Yll Shala",
+      "account": "Amiy",
+      "initials": "YS",
+      "id": "yll",
+      "meetings": 0,
+      "kpi": 3,
+      "bonus": 0,
+      "approved": false,
+      "kpiProgressPct": 0
     },
     {
       "name": "Aleksandro Klincarski",
@@ -497,9 +508,9 @@
     }
   ],
   "stats": {
-    "totalRecords": 42,
-    "aggregatedRows": 38,
+    "totalRecords": 43,
+    "aggregatedRows": 39,
     "approvedCount": 0,
-    "uniqueSdrs": 31
+    "uniqueSdrs": 32
   }
 }
