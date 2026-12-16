@@ -1,8 +1,8 @@
 {
   "month": "December",
   "monthFile": "december",
-  "rosterSize": 44,
-  "generatedAt": "2026-12-16T12:02:42.064Z",
+  "rosterSize": 40,
+  "generatedAt": "2026-12-16T13:02:27.193Z",
   "topEarner": {
     "name": "Elida Avdimetaj",
     "account": "Draftt.io",
@@ -39,6 +39,14 @@
       "pct": 100
     },
     {
+      "name": "Natasa Dimovska",
+      "initials": "ND",
+      "id": "natasa",
+      "meetings": 7,
+      "kpi": 5,
+      "pct": 100
+    },
+    {
       "name": "Drijon Shala",
       "initials": "DS",
       "id": "drijon",
@@ -53,14 +61,6 @@
       "meetings": 2,
       "kpi": 4,
       "pct": 50
-    },
-    {
-      "name": "Natasa Dimovska",
-      "initials": "ND",
-      "id": "natasa",
-      "meetings": 2,
-      "kpi": 5,
-      "pct": 40
     },
     {
       "name": "Vesa Avdiu",
@@ -111,6 +111,17 @@
       "kpiProgressPct": 200
     },
     {
+      "name": "Natasa Dimovska",
+      "account": "Ignize",
+      "initials": "ND",
+      "id": "natasa",
+      "meetings": 7,
+      "kpi": 5,
+      "bonus": 510,
+      "approved": false,
+      "kpiProgressPct": 140
+    },
+    {
       "name": "Drijon Shala",
       "account": "BLOCKS",
       "initials": "DS",
@@ -131,17 +142,6 @@
       "bonus": 40,
       "approved": false,
       "kpiProgressPct": 50
-    },
-    {
-      "name": "Natasa Dimovska",
-      "account": "Ignize",
-      "initials": "ND",
-      "id": "natasa",
-      "meetings": 2,
-      "kpi": 5,
-      "bonus": 40,
-      "approved": false,
-      "kpiProgressPct": 40
     },
     {
       "name": "Vesa Avdiu",
@@ -186,17 +186,6 @@
       "bonus": 20,
       "approved": false,
       "kpiProgressPct": 33
-    },
-    {
-      "name": "Art Qorrolli",
-      "account": "Swimm",
-      "initials": "AQ",
-      "id": "art",
-      "meetings": 1,
-      "kpi": 5,
-      "bonus": 20,
-      "approved": false,
-      "kpiProgressPct": 20
     },
     {
       "name": "Liza Krivaça",
@@ -441,17 +430,6 @@
       "kpiProgressPct": 0
     },
     {
-      "name": "Mais Cash",
-      "account": "Swimm",
-      "initials": "MC",
-      "id": "mais",
-      "meetings": 0,
-      "kpi": 5,
-      "bonus": 0,
-      "approved": false,
-      "kpiProgressPct": 0
-    },
-    {
       "name": "Gentian Elezi",
       "account": "Swimm",
       "initials": "GE",
@@ -467,17 +445,6 @@
       "account": "Swimm",
       "initials": "DÇ",
       "id": "deni",
-      "meetings": 0,
-      "kpi": 5,
-      "bonus": 0,
-      "approved": false,
-      "kpiProgressPct": 0
-    },
-    {
-      "name": "Altin Krasniqi",
-      "account": "Swimm",
-      "initials": "AK",
-      "id": "altin",
       "meetings": 0,
       "kpi": 5,
       "bonus": 0,
@@ -509,8 +476,8 @@
   ],
   "stats": {
     "totalRecords": 43,
-    "aggregatedRows": 39,
+    "aggregatedRows": 36,
     "approvedCount": 0,
-    "uniqueSdrs": 32
+    "uniqueSdrs": 29
   }
 }
