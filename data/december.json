@@ -2,7 +2,7 @@
   "month": "December",
   "monthFile": "december",
   "rosterSize": 44,
-  "generatedAt": "2026-12-16T08:01:56.827Z",
+  "generatedAt": "2026-12-16T09:01:33.846Z",
   "topEarner": {
     "name": "Elida Avdimetaj",
     "account": "Draftt.io",
@@ -71,20 +71,20 @@
       "pct": 20
     },
     {
+      "name": "Yll Shala",
+      "initials": "YS",
+      "id": "yll",
+      "meetings": 1,
+      "kpi": 3,
+      "pct": 33
+    },
+    {
       "name": "Lear Chilku",
       "initials": "LC",
       "id": "lear",
       "meetings": 1,
       "kpi": 3,
       "pct": 33
-    },
-    {
-      "name": "Art Qorrolli",
-      "initials": "AQ",
-      "id": "art",
-      "meetings": 1,
-      "kpi": 5,
-      "pct": 20
     }
   ],
   "allEarners": [
@@ -155,10 +155,32 @@
       "kpiProgressPct": 20
     },
     {
+      "name": "Yll Shala",
+      "account": "Amiy",
+      "initials": "YS",
+      "id": "yll",
+      "meetings": 1,
+      "kpi": 3,
+      "bonus": 20,
+      "approved": false,
+      "kpiProgressPct": 33
+    },
+    {
       "name": "Lear Chilku",
       "account": "Pavilion",
       "initials": "LC",
       "id": "lear",
+      "meetings": 1,
+      "kpi": 3,
+      "bonus": 20,
+      "approved": false,
+      "kpiProgressPct": 33
+    },
+    {
+      "name": " Milena Mitrushov",
+      "account": "Amiy",
+      "initials": "MM",
+      "id": "milena",
       "meetings": 1,
       "kpi": 3,
       "bonus": 20,
@@ -199,13 +221,13 @@
       "kpiProgressPct": 33
     },
     {
-      "name": "Yll Shala",
-      "account": "Amiy",
-      "initials": "YS",
-      "id": "yll",
+      "name": "Metodi Atanasov",
+      "account": "BLOCKS",
+      "initials": "MA",
+      "id": "metodi",
       "meetings": 0,
       "kpi": 3,
-      "bonus": 0,
+      "bonus": 1,
       "approved": false,
       "kpiProgressPct": 0
     },
@@ -342,34 +364,12 @@
       "kpiProgressPct": 0
     },
     {
-      "name": " Milena Mitrushov",
-      "account": "Amiy",
-      "initials": "MM",
-      "id": "milena",
-      "meetings": 0,
-      "kpi": 3,
-      "bonus": 0,
-      "approved": false,
-      "kpiProgressPct": 0
-    },
-    {
       "name": "Metodi Atanasov",
       "account": "Ledge.co",
       "initials": "MA",
       "id": "metodi",
       "meetings": 0,
       "kpi": 4,
-      "bonus": 0,
-      "approved": false,
-      "kpiProgressPct": 0
-    },
-    {
-      "name": "Metodi Atanasov",
-      "account": "BLOCKS",
-      "initials": "MA",
-      "id": "metodi",
-      "meetings": 0,
-      "kpi": 3,
       "bonus": 0,
       "approved": false,
       "kpiProgressPct": 0
