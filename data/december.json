@@ -2,7 +2,7 @@
   "month": "December",
   "monthFile": "december",
   "rosterSize": 40,
-  "generatedAt": "2026-12-17T15:01:40.216Z",
+  "generatedAt": "2026-12-17T16:00:50.655Z",
   "topEarner": {
     "name": "Elida Avdimetaj",
     "account": "Draftt.io",
@@ -47,6 +47,14 @@
       "pct": 100
     },
     {
+      "name": "Rona Kingji",
+      "initials": "RK",
+      "id": "rona",
+      "meetings": 3,
+      "kpi": 3,
+      "pct": 100
+    },
+    {
       "name": "Drijon Shala",
       "initials": "DS",
       "id": "drijon",
@@ -74,14 +82,6 @@
       "name": "Yll Shala",
       "initials": "YS",
       "id": "yll",
-      "meetings": 1,
-      "kpi": 3,
-      "pct": 33
-    },
-    {
-      "name": "Lear Chilku",
-      "initials": "LC",
-      "id": "lear",
       "meetings": 1,
       "kpi": 3,
       "pct": 33
@@ -120,6 +120,17 @@
       "bonus": 510,
       "approved": false,
       "kpiProgressPct": 140
+    },
+    {
+      "name": "Rona Kingji",
+      "account": "Bites",
+      "initials": "RK",
+      "id": "rona",
+      "meetings": 3,
+      "kpi": 3,
+      "bonus": 310,
+      "approved": false,
+      "kpiProgressPct": 100
     },
     {
       "name": "Drijon Shala",
@@ -197,17 +208,6 @@
       "bonus": 20,
       "approved": false,
       "kpiProgressPct": 25
-    },
-    {
-      "name": "Rona Kingji",
-      "account": "Bites",
-      "initials": "RK",
-      "id": "rona",
-      "meetings": 1,
-      "kpi": 3,
-      "bonus": 20,
-      "approved": false,
-      "kpiProgressPct": 33
     },
     {
       "name": "Metodi Atanasov",
