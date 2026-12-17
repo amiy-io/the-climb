@@ -2,7 +2,7 @@
   "month": "December",
   "monthFile": "december",
   "rosterSize": 40,
-  "generatedAt": "2026-12-17T19:01:59.933Z",
+  "generatedAt": "2026-12-17T20:02:55.926Z",
   "topEarner": {
     "name": "Elida Avdimetaj",
     "account": "Draftt.io",
@@ -177,6 +177,17 @@
       "kpiProgressPct": 33
     },
     {
+      "name": "George Bugarovic",
+      "account": "Cloud IBR",
+      "initials": "GB",
+      "id": "george",
+      "meetings": 1,
+      "kpi": 7,
+      "bonus": 20,
+      "approved": false,
+      "kpiProgressPct": 14
+    },
+    {
       "name": "Lear Chilku",
       "account": "Pavilion",
       "initials": "LC",
@@ -293,17 +304,6 @@
       "id": "erblin",
       "meetings": 0,
       "kpi": 5,
-      "bonus": 0,
-      "approved": false,
-      "kpiProgressPct": 0
-    },
-    {
-      "name": "George Bugarovic",
-      "account": "Cloud IBR",
-      "initials": "GB",
-      "id": "george",
-      "meetings": 0,
-      "kpi": 7,
       "bonus": 0,
       "approved": false,
       "kpiProgressPct": 0
