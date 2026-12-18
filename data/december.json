@@ -2,7 +2,7 @@
   "month": "December",
   "monthFile": "december",
   "rosterSize": 40,
-  "generatedAt": "2026-12-18T15:01:55.824Z",
+  "generatedAt": "2026-12-18T16:04:02.064Z",
   "topEarner": {
     "name": "Elida Avdimetaj",
     "account": "Draftt.io",
@@ -63,6 +63,14 @@
       "pct": 25
     },
     {
+      "name": "Gerard Daberdaku",
+      "initials": "GD",
+      "id": "gerard",
+      "meetings": 2,
+      "kpi": 7,
+      "pct": 29
+    },
+    {
       "name": "Lea Buzhala",
       "initials": "LB",
       "id": "lea",
@@ -77,14 +85,6 @@
       "meetings": 1,
       "kpi": 5,
       "pct": 20
-    },
-    {
-      "name": "Yll Shala",
-      "initials": "YS",
-      "id": "yll",
-      "meetings": 1,
-      "kpi": 3,
-      "pct": 33
     }
   ],
   "allEarners": [
@@ -142,6 +142,17 @@
       "bonus": 70,
       "approved": false,
       "kpiProgressPct": 25
+    },
+    {
+      "name": "Gerard Daberdaku",
+      "account": "Network box USA",
+      "initials": "GD",
+      "id": "gerard",
+      "meetings": 2,
+      "kpi": 7,
+      "bonus": 40,
+      "approved": false,
+      "kpiProgressPct": 29
     },
     {
       "name": "Lea Buzhala",
@@ -475,9 +486,9 @@
     }
   ],
   "stats": {
-    "totalRecords": 43,
-    "aggregatedRows": 36,
+    "totalRecords": 44,
+    "aggregatedRows": 37,
     "approvedCount": 0,
-    "uniqueSdrs": 29
+    "uniqueSdrs": 30
   }
 }
