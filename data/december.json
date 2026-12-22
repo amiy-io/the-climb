@@ -2,7 +2,7 @@
   "month": "December",
   "monthFile": "december",
   "rosterSize": 40,
-  "generatedAt": "2026-12-22T15:03:29.674Z",
+  "generatedAt": "2026-12-22T16:03:00.590Z",
   "topEarner": {
     "name": "Elida Avdimetaj",
     "account": "Draftt.io",
@@ -50,7 +50,7 @@
       "name": "Rona Kingji",
       "initials": "RK",
       "id": "rona",
-      "meetings": 3,
+      "meetings": 4,
       "kpi": 3,
       "pct": 100
     },
@@ -126,11 +126,11 @@
       "account": "Bites",
       "initials": "RK",
       "id": "rona",
-      "meetings": 3,
+      "meetings": 4,
       "kpi": 3,
-      "bonus": 310,
+      "bonus": 330,
       "approved": false,
-      "kpiProgressPct": 100
+      "kpiProgressPct": 133
     },
     {
       "name": "Drijon Shala",
