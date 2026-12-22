@@ -2,7 +2,7 @@
   "month": "December",
   "monthFile": "december",
   "rosterSize": 40,
-  "generatedAt": "2026-12-22T08:03:32.848Z",
+  "generatedAt": "2026-12-22T09:04:12.824Z",
   "topEarner": {
     "name": "Elida Avdimetaj",
     "account": "Draftt.io",
@@ -71,20 +71,20 @@
       "pct": 29
     },
     {
+      "name": "Metodi Atanasov",
+      "initials": "MA",
+      "id": "metodi",
+      "meetings": 2,
+      "kpi": 5,
+      "pct": 40
+    },
+    {
       "name": "Lea Buzhala",
       "initials": "LB",
       "id": "lea",
       "meetings": 2,
       "kpi": 4,
       "pct": 50
-    },
-    {
-      "name": "Vesa Avdiu",
-      "initials": "VA",
-      "id": "vesa",
-      "meetings": 1,
-      "kpi": 5,
-      "pct": 20
     }
   ],
   "allEarners": [
@@ -155,10 +155,32 @@
       "kpiProgressPct": 29
     },
     {
+      "name": "Metodi Atanasov",
+      "account": "Global Surveyz",
+      "initials": "MA",
+      "id": "metodi",
+      "meetings": 2,
+      "kpi": 5,
+      "bonus": 40,
+      "approved": false,
+      "kpiProgressPct": 40
+    },
+    {
       "name": "Lea Buzhala",
       "account": "Ledge.co",
       "initials": "LB",
       "id": "lea",
+      "meetings": 2,
+      "kpi": 4,
+      "bonus": 40,
+      "approved": false,
+      "kpiProgressPct": 50
+    },
+    {
+      "name": "Liza Krivaça",
+      "account": "ClarityQ",
+      "initials": "LK",
+      "id": "liza",
       "meetings": 2,
       "kpi": 4,
       "bonus": 40,
@@ -219,17 +241,6 @@
       "bonus": 20,
       "approved": false,
       "kpiProgressPct": 33
-    },
-    {
-      "name": "Liza Krivaça",
-      "account": "ClarityQ",
-      "initials": "LK",
-      "id": "liza",
-      "meetings": 1,
-      "kpi": 4,
-      "bonus": 20,
-      "approved": false,
-      "kpiProgressPct": 25
     },
     {
       "name": "Metodi Atanasov",
@@ -313,17 +324,6 @@
       "account": "Pavilion",
       "initials": "ER",
       "id": "erblin",
-      "meetings": 0,
-      "kpi": 5,
-      "bonus": 0,
-      "approved": false,
-      "kpiProgressPct": 0
-    },
-    {
-      "name": "Metodi Atanasov",
-      "account": "Global Surveyz",
-      "initials": "MA",
-      "id": "metodi",
       "meetings": 0,
       "kpi": 5,
       "bonus": 0,
