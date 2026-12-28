@@ -1,8 +1,8 @@
 {
   "month": "December",
   "monthFile": "december",
-  "rosterSize": 41,
-  "generatedAt": "2026-12-28T14:01:02.302Z",
+  "rosterSize": 40,
+  "generatedAt": "2026-12-28T15:04:17.932Z",
   "topEarner": {
     "name": "Elida Avdimetaj",
     "account": "Draftt.io",
@@ -375,17 +375,6 @@
       "kpiProgressPct": 0
     },
     {
-      "name": " Paul Shatilov",
-      "account": "Markival",
-      "initials": "PS",
-      "id": "paul",
-      "meetings": 0,
-      "kpi": 4,
-      "bonus": 0,
-      "approved": false,
-      "kpiProgressPct": 0
-    },
-    {
       "name": "George Bugarovic",
       "account": "Markival",
       "initials": "GB",
@@ -476,8 +465,8 @@
   ],
   "stats": {
     "totalRecords": 44,
-    "aggregatedRows": 36,
+    "aggregatedRows": 35,
     "approvedCount": 0,
-    "uniqueSdrs": 29
+    "uniqueSdrs": 28
   }
 }
