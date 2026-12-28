@@ -1,8 +1,8 @@
 {
   "month": "December",
   "monthFile": "december",
-  "rosterSize": 42,
-  "generatedAt": "2026-12-28T10:03:22.431Z",
+  "rosterSize": 41,
+  "generatedAt": "2026-12-28T11:04:22.684Z",
   "topEarner": {
     "name": "Elida Avdimetaj",
     "account": "Draftt.io",
@@ -472,23 +472,12 @@
       "bonus": 0,
       "approved": false,
       "kpiProgressPct": 0
-    },
-    {
-      "name": "Rea Bitri",
-      "account": "Bites",
-      "initials": "RB",
-      "id": "rea",
-      "meetings": 0,
-      "kpi": 3,
-      "bonus": 0,
-      "approved": false,
-      "kpiProgressPct": 0
     }
   ],
   "stats": {
     "totalRecords": 44,
-    "aggregatedRows": 37,
+    "aggregatedRows": 36,
     "approvedCount": 0,
-    "uniqueSdrs": 30
+    "uniqueSdrs": 29
   }
 }
