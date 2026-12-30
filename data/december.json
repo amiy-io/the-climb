@@ -2,7 +2,7 @@
   "month": "December",
   "monthFile": "december",
   "rosterSize": 40,
-  "generatedAt": "2026-12-30T10:04:18.902Z",
+  "generatedAt": "2026-12-30T11:02:58.531Z",
   "topEarner": {
     "name": "Elida Avdimetaj",
     "account": "Draftt.io",
@@ -19,8 +19,39 @@
     "overBy": 7,
     "summary": "KPI smashed. 7 meetings over target."
   },
-  "paidOutTotal": 0,
-  "paidOut": [],
+  "paidOutTotal": 2257,
+  "paidOut": [
+    {
+      "name": "Elida Avdimetaj",
+      "initials": "EA",
+      "bonus": 1067
+    },
+    {
+      "name": "Medina Gashi",
+      "initials": "MG",
+      "bonus": 780
+    },
+    {
+      "name": "Rona Kingji",
+      "initials": "RK",
+      "bonus": 330
+    },
+    {
+      "name": "Liza Krivaça",
+      "initials": "LK",
+      "bonus": 40
+    },
+    {
+      "name": "Vesa Avdiu",
+      "initials": "VA",
+      "bonus": 40
+    },
+    {
+      "name": "Klodian Kelmendi",
+      "initials": "KK",
+      "bonus": 0
+    }
+  ],
   "seasonTrack": [
     {
       "name": "Elida Avdimetaj",
@@ -96,7 +127,7 @@
       "meetings": 12,
       "kpi": 5,
       "bonus": 1067,
-      "approved": false,
+      "approved": true,
       "kpiProgressPct": 240
     },
     {
@@ -107,7 +138,7 @@
       "meetings": 10,
       "kpi": 5,
       "bonus": 780,
-      "approved": false,
+      "approved": true,
       "kpiProgressPct": 200
     },
     {
@@ -129,7 +160,7 @@
       "meetings": 4,
       "kpi": 3,
       "bonus": 330,
-      "approved": false,
+      "approved": true,
       "kpiProgressPct": 133
     },
     {
@@ -184,7 +215,7 @@
       "meetings": 2,
       "kpi": 4,
       "bonus": 40,
-      "approved": false,
+      "approved": true,
       "kpiProgressPct": 50
     },
     {
@@ -195,7 +226,7 @@
       "meetings": 1,
       "kpi": 5,
       "bonus": 40,
-      "approved": false,
+      "approved": true,
       "kpiProgressPct": 20
     },
     {
@@ -459,14 +490,14 @@
       "meetings": 0,
       "kpi": 4,
       "bonus": 0,
-      "approved": false,
+      "approved": true,
       "kpiProgressPct": 0
     }
   ],
   "stats": {
     "totalRecords": 45,
     "aggregatedRows": 35,
-    "approvedCount": 0,
+    "approvedCount": 6,
     "uniqueSdrs": 28
   }
 }
